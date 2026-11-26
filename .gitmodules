@@ -134,3 +134,6 @@
 	path = CubeF7_CMSIS
 	url = https://github.com/menachemFried/CubeF7_CMSIS
 	branch = V5.4.0_cm7_no_doc
+[submodule "Drivers/CMSIS"]
+	path = Drivers/CMSIS
+	url = https://github.com/menachemFried/CubeF7_CMSIS
