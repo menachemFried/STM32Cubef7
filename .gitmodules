@@ -2,41 +2,13 @@
 	path = Drivers/STM32F7xx_HAL_Driver
 	url = https://github.com/STMicroelectronics/stm32f7xx_hal_driver.git
 	branch = master
-[submodule "Drivers/CMSIS/Device/ST/STM32F7xx"]
-	path = Drivers/CMSIS/Device/ST/STM32F7xx
-	url = https://github.com/STMicroelectronics/cmsis_device_f7.git
-	branch = master
 [submodule "Drivers/BSP/STM32F7xx_Nucleo_144"]
 	path = Drivers/BSP/STM32F7xx_Nucleo_144
 	url = https://github.com/STMicroelectronics/stm32f7xx-nucleo-144-bsp.git
 	branch = main
-[submodule "Drivers/BSP/STM32F723E-Discovery"]
-	path = Drivers/BSP/STM32F723E-Discovery
-	url = https://github.com/STMicroelectronics/32f723ediscovery-bsp.git
-	branch = main
-[submodule "Drivers/BSP/STM32F769I-Discovery"]
-	path = Drivers/BSP/STM32F769I-Discovery
-	url = https://github.com/STMicroelectronics/32f769idiscovery-bsp.git
-	branch = main
-[submodule "Drivers/BSP/STM32F7308-Discovery"]
-	path = Drivers/BSP/STM32F7308-Discovery
-	url = https://github.com/STMicroelectronics/stm32f7308-dk-bsp.git
-	branch = main
-[submodule "Drivers/BSP/STM32F7508-Discovery"]
-	path = Drivers/BSP/STM32F7508-Discovery
-	url = https://github.com/STMicroelectronics/stm32f7508-dk-bsp.git
-	branch = main
-[submodule "Drivers/BSP/STM32746G-Discovery"]
-	path = Drivers/BSP/STM32746G-Discovery
-	url = https://github.com/STMicroelectronics/32f746gdiscovery-bsp.git
-	branch = main
 [submodule "Drivers/BSP/STM32756G_EVAL"]
 	path = Drivers/BSP/STM32756G_EVAL
 	url = https://github.com/STMicroelectronics/stm32756g-eval-bsp.git
-	branch = main
-[submodule "Drivers/BSP/STM32F769I_EVAL"]
-	path = Drivers/BSP/STM32F769I_EVAL
-	url = https://github.com/STMicroelectronics/stm32f769i-eval-bsp.git
 	branch = main
 [submodule "Drivers/BSP/Components/Common"]
 	path = Drivers/BSP/Components/Common
@@ -142,10 +114,6 @@
 	path = Drivers/BSP/Components/w25q128j
 	url = https://github.com/STMicroelectronics/stm32-w25q128j.git
 	branch = main
-[submodule "Middlewares/Third_Party/FatFs"]
-	path = Middlewares/Third_Party/FatFs
-	url = https://github.com/STMicroelectronics/stm32-mw-fatfs
-	branch = master
 [submodule "Middlewares/Third_Party/FreeRTOS"]
 	path = Middlewares/Third_Party/FreeRTOS
 	url = https://github.com/STMicroelectronics/stm32-mw-freertos
@@ -154,14 +122,6 @@
 	path = Middlewares/Third_Party/LwIP
 	url = https://github.com/STMicroelectronics/stm32-mw-lwip
 	branch = master
-[submodule "Middlewares/Third_Party/LibJPEG"]
-	path = Middlewares/Third_Party/LibJPEG
-	url = https://github.com/STMicroelectronics/stm32-mw-libjpeg
-	branch = main
-[submodule "Middlewares/Third_Party/mbedTLS"]
-	path = Middlewares/Third_Party/mbedTLS
-	url = https://github.com/STMicroelectronics/stm32-mw-mbedtls
-	branch = main
 [submodule "Middlewares/ST/STM32_USB_Device_Library"]
 	path = Middlewares/ST/STM32_USB_Device_Library
 	url = https://github.com/STMicroelectronics/stm32-mw-usb-device
@@ -170,3 +130,7 @@
 	path = Middlewares/ST/STM32_USB_Host_Library
 	url = https://github.com/STMicroelectronics/stm32-mw-usb-host
 	branch = master
+[submodule "CubeF7_CMSIS"]
+	path = CubeF7_CMSIS
+	url = https://github.com/menachemFried/CubeF7_CMSIS
+	branch = V5.4.0_cm7_no_doc
